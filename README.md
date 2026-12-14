@@ -3,7 +3,7 @@ Windows向けの個人用小説執筆アプリです。本文、人物や世界�
 
 Windows向け配布版 **v27** を公開しています。
 
-制作者は **かたぎりはるか** です。
+制作者は **月城凛** です。
 
 [公式配布ページ](https://github.com/516inside/tsuzuri) ／ [ダウンロード](https://github.com/516inside/tsuzuri/releases) ／ [お問い合わせ（GitHub Issues）](https://github.com/516inside/tsuzuri/issues)
 
