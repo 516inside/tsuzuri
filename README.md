@@ -1,9 +1,9 @@
 # 綴り
 Windows向けの個人用小説執筆アプリです。本文、人物や世界観の設定、プロット、相関図、時系列、ネタ帳を作品ごとに整理できます。作品は自分のPCに保存します。
 
-Windows向け配布版 **v29** を公開しています。2026年12月17日に、表紙の画像登録・設定画面と既存文章への字下げ適用を追加した配布ファイルに差し替えました。保存まわりの修正も含む詳細は [v29のリリースノート](https://github.com/516inside/tsuzuri/releases/tag/v29) をご覧ください。
+Windows向け配布版 **v30** を公開しています。時系列の表に日付と人物別の出来事を直接入力できるようになりました。執筆中も右側の補助パネルから設定やネタを編集できます。更新後に画面が古いまま残る問題も修正しました。
 
-**差し替え前のv29をご利用の場合、今回の追加機能は自動更新で通知されません。現在の配布ファイルをダウンロードし、下記の「保存と手動更新」の手順で更新してください。** バージョン表示は引き続きv29です。
+[v30のリリースノート](https://github.com/516inside/tsuzuri/releases/tag/v30)
 
 制作者は **月城凛** です。
 
@@ -14,9 +14,9 @@ Windows向け配布版 **v29** を公開しています。2026年12月17日に�
 ## ダウンロード
 [最新版の配布ページ](https://github.com/516inside/tsuzuri/releases/latest)を開いて、Assetsから以下のファイルを選んでください。
 
-- 通常はこちら　[インストーラー版](https://github.com/516inside/tsuzuri/releases/download/v29/Tsuzuri_Setup_v29.exe)
-- インストールせずに使う場合　[ポータブル版ZIP](https://github.com/516inside/tsuzuri/releases/download/v29/Tsuzuri_portable_v29.zip)
-- ファイル確認用　[SHA256一覧](https://github.com/516inside/tsuzuri/releases/download/v29/SHA256SUMS.txt)
+- 通常はこちら　[インストーラー版](https://github.com/516inside/tsuzuri/releases/download/v30/Tsuzuri_Setup_v30.exe)
+- インストールせずに使う場合　[ポータブル版ZIP](https://github.com/516inside/tsuzuri/releases/download/v30/Tsuzuri_portable_v30.zip)
+- ファイル確認用　[SHA256一覧](https://github.com/516inside/tsuzuri/releases/download/v30/SHA256SUMS.txt)
 
 GitHubが自動表示する「Source code」のZIPは配布用文書のみです。アプリは上記のEXEまたはポータブルZIPを選んでください。
 
@@ -31,7 +31,7 @@ GitHubが自動表示する「Source code」のZIPは配布用文書のみです
 起動時に公式GitHubの最新版を確認します。画面上部のバージョン番号から手動確認と自動確認の停止ができます。
 新しい版があれば、更新内容と利用規約を確認し、更新ボタンを押すとダウンロード、SHA256照合、保存、作品バックアップ、更新・再起動を行います。
 
-**v27以前からv29に更新する場合は、下記の手動更新が必要です。**
+**v27以前からv30に更新する場合は、下記の手動更新が必要です。**
 
 ポータブル版の差し替え・再起動・原稿保持は確認済みです。インストール版の自動更新は実機未確認です。
 
